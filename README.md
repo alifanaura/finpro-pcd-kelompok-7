@@ -4,6 +4,8 @@ Final project mata kuliah Pengolahan Citra Digital, Kelompok 7.
 
 Anggota:
 Naura Alifa Damayanti, Andi Nabil Safaraz, Muhammad Iqbal Hilmi, Dania Hafiza, Jundan Saiful Haq
+Link Notebook:
+(https://colab.research.google.com/drive/14pcI8i5-CtJyqzANI6IudfWWkdkliEyq?usp=sharing)
 
 Sistem ini menerima foto jalan raya, mendeteksi lokasi setiap plat nomor, lalu menentukan label ganjil atau genap dari digit terakhir setiap plat (`digit % 2`). Semua tahap memakai pengolahan citra dan machine learning klasik, tanpa deep learning.
 
