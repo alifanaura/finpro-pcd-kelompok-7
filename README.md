@@ -41,8 +41,6 @@ Library utama: OpenCV, NumPy, pandas, scikit-image, scikit-learn, XGBoost, matpl
 
 ## Hasil
 
-Semua angka berikut dihitung pada split `test` (100 foto, 197 plat) dan tersimpan di folder `results/`.
-
 | Tahap | Metrik | Nilai |
 |-------|--------|------:|
 | Deteksi ROI (IoU ≥ 0,30) | Precision | 86,8% |
@@ -79,7 +77,6 @@ Temuan utama:
 
 ```
 notebooks/   notebook utama (tanpa output)
-results/     notebook hasil run dan file CSV
 laporan/     naskah laporan format IEEE
 proposal/    proposal
 ```
